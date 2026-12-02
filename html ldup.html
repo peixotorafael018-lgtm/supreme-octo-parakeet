@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeadUp Digital - Landing Pages para Captação de Leads</title>
+    <meta name="description" content="Landing pages estratégicas para transformar visitantes em oportunidades de negócio.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header id="inicio" class="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="arrow-icon">↗</span> <strong>LeadUp</strong>
+            </div>
+            <nav class="nav-menu">
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Principal (Hero) -->
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="sub-title">SUA EMPRESA PODE</span>
+                    <h1>CONQUISTAR MAIS CLIENTES NO DIGITAL</h1>
+                    <p>Landing pages estratégicas para transformar visitantes em oportunidades de negócio.</p>
+                    <a href="#contato" class="btn btn-primary">Quero atrair clientes</a>
+                </div>
+                <div class="hero-card">
+                    <div class="card-inner">
+                        <span class="card-tag">LEADS</span>
+                        <div class="chart-line">↗</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Benefícios -->
+        <section class="benefits container">
+            <h2>Por que escolher a LeadUp?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h3>Design responsivo</h3>
+                </div>
+                <div class="benefit-card">
+                    <h3>Foco em conversão</h3>
+                </div>
+                <div class="benefit-card">
+                    <h3>Contato simplificado</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Serviços -->
+        <section id="servicos" class="services container">
+            <h2>Nossos Serviços</h2>
+            <div class="services-list">
+                <ul>
+                    <li>Landing pages de alta performance</li>
+                    <li>Estratégia digital focada em resultados</li>
+                    <li>Formulários de captação otimizados</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Seção Contato / Formulário -->
+        <section id="contato" class="contact-section">
+            <div class="container">
+                <div class="form-wrapper" id="formWrapper">
+                    <h2>Vamos conversar sobre seu projeto?</h2>
+                    <p>Preencha os dados e nossa equipe entrará em contato.</p>
+                    
+                    <form id="leadForm" novalidate>
+                        <div class="form-group">
+                            <label for="nome">Nome completo *</label>
+                            <input type="text" id="nome" name="nome" placeholder="Rafael da Silva" required>
+                            <span class="error-msg" id="error-nome"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" placeholder="rafael@email.com" required>
+                            <span class="error-msg" id="error-email"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefone">Telefone / WhatsApp *</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(51) 99999-0000" required>
+                            <span class="error-msg" id="error-telefone"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="empresa">Empresa (opcional)</label>
+                            <input type="text" id="empresa" name="empresa" placeholder="Minha Empresa">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="servico">Serviço de interesse *</label>
+                            <input type="text" id="servico" name="servico" value="Landing page" required>
+                            <span class="error-msg" id="error-servico"></span>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Quero receber uma proposta..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group full-width">
+                            <label>
+                                <input type="checkbox" id="privacidade" name="privacidade" required>
+                                Li e aceito o aviso de privacidade.
+                            </label>
+                            <span class="error-msg" id="error-privacidade"></span>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <button type="submit" id="btnSubmit" class="btn btn-primary">Enviar solicitação</button>
+                        </div>
+                        <small class="form-note">* Campos obrigatórios. O e-mail será validado antes do envio.</small>
+                    </form>
+                </div>
+
+                <!-- Tela de Sucesso (Inicialmente oculta) -->
+                <div id="successScreen" class="success-screen hidden">
+                    <div class="success-icon">✓</div>
+                    <h2>Solicitação enviada com sucesso!</h2>
+                    <p>Obrigado pelo contato. A equipe LeadUp Digital retornará assim que possível.</p>
+                    <button id="btnVoltar" class="btn btn-primary">Voltar para a página</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 LeadUp Digital. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
